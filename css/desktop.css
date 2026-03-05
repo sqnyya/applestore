@@ -1,0 +1,29 @@
+@media screen and (min-width:1051px){
+
+.ul{
+display: flex;
+justify-content: space-around;
+list-style-type: none;
+}
+    .hero{
+        width: 100%;
+        height: 100%;
+    }
+
+.hero__p{
+  color: aliceblue;
+
+}
+    .card {
+  width: 260px;
+  padding: 20px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #1a1933, #0f0e1d);
+  border: 3px solid #6c4ab6;
+  box-shadow:
+    0 0 0 8px rgba(253, 97, 13, 0.952),
+    0 15px 25px rgba(252, 116, 19, 0.6);
+  transition: 0.3s;
+}
+
+}

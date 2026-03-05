@@ -1,0 +1,96 @@
+@media screen and (max-width:769px){
+   .hero{
+    width: 100%;
+    height: 300px;
+   }
+
+    label {
+  display: none;
+  cursor: pointer;
+  width: 32px;
+  height: 24px;
+  position: relative;
+}
+label span,
+label span::before,
+label span::after {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 4px;
+  background: linear-gradient(90deg, #e79f83, #ff593c);
+  border-radius: 3px;
+  transition: 0.35s ease;
+  box-shadow: 0 0 8px rgba(254, 90, 8, 0.6);
+}
+label span {
+  top: 10px;
+}
+label span::before {
+  top: -10px;
+}
+label span::after {
+  top: 10px;
+}
+nav ul {
+  display: none;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  width: 80%;
+  flex-direction: column;
+  gap: 25px;
+  padding: 25px;
+  background: rgba(19, 18, 77, 0.6);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(48, 23, 77, 0.6);
+  text-decoration: none;
+}
+
+nav li{
+ list-style-type: none;
+ text-decoration: none;
+}
+label {
+  display: block;
+}
+#burger:checked ~ nav ul {
+  display: flex;
+  z-index: 100;
+}
+#burger:checked + label span {
+  background: transparent;
+  box-shadow: none;
+}
+#burger:checked + label span::before {
+  transform: rotate(45deg);
+  top: 0;
+}
+#burger:checked + label span::after {
+  transform: rotate(-45deg);
+  top: 0;
+}
+.cards{
+ display: flex;
+flex-direction: column;
+align-items: center;
+
+  width:100%;
+}
+
+.news{
+  display: flex;
+  flex-direction: column;
+height: 630px;
+}
+.news__block1{
+  width:40%;
+  padding: 20px;
+  margin:20px;
+}
+.hero__p{
+  color: aliceblue;
+ font-size: 20px;
+}
+}

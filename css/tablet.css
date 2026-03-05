@@ -1,0 +1,43 @@
+@media screen and (min-width:769px) and (max-width:1050px){
+  .ul{
+display: flex;
+justify-content: space-around;
+list-style-type: none;
+}
+     .hero{
+        width: 100%;
+  
+      
+    }
+    .hero__p{
+  color: aliceblue;
+  font-size: 27px;
+ 
+}
+    .products{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .cards{
+ display: flex;
+gap:16px;
+ flex-wrap: wrap;
+ padding: 16px;
+}
+#full-width{
+  width: 100%;
+}
+#half-width{
+  width: calc(50%-8px);
+}
+.news{
+  display: flex;
+  flex-wrap: wrap;
+margin-bottom: 80px;
+}
+.news__block1{
+  width:40%;
+  padding: 20px;
+  margin:20px;
+}
+}
